@@ -1,0 +1,64 @@
+{
+  "map": "deathrun_2011",
+  "updatedAt": "2026-12-07T00:00:04.405Z",
+  "runs": [
+    {
+      "uid": "1O7BKAN75",
+      "rid": 99409,
+      "hash": "34246b783b13b5b11a512660a3e927f9036b419037c4e4514e8d516cb7b34339",
+      "t": 15690,
+      "sid": "STEAM_0:1:780576434",
+      "at": "2026-12-06T21:10:22.000Z",
+      "zip": "00015690_STEAM_0_1_780576434_20261206-211022.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "deathrun_2011-20261206-#1O7BKAN75.dem",
+          "off": 67,
+          "size": 168479
+        },
+        {
+          "type": "analysis",
+          "name": "deathrun_2011-20261206-#1O7BKAN75.analysis.json",
+          "off": 168623,
+          "size": 181777
+        },
+        {
+          "type": "replay",
+          "name": "99409.replay.xz",
+          "off": 350445,
+          "size": 27944
+        }
+      ]
+    },
+    {
+      "uid": "7E7319GV8",
+      "rid": 99403,
+      "hash": "7697e65ee07218816b8ed3bd5ab486bd51ef783d2b69ef5d94262e93ddfa4dc3",
+      "t": 17218,
+      "sid": "STEAM_0:1:535992651",
+      "at": "2026-12-06T21:08:07.000Z",
+      "zip": "00017218_STEAM_0_1_535992651_20261206-210807.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "deathrun_2011-20261206-#7E7319GV8.dem",
+          "off": 67,
+          "size": 169633
+        },
+        {
+          "type": "analysis",
+          "name": "deathrun_2011-20261206-#7E7319GV8.analysis.json",
+          "off": 169777,
+          "size": 208010
+        },
+        {
+          "type": "replay",
+          "name": "99403.replay.xz",
+          "off": 377832,
+          "size": 30208
+        }
+      ]
+    }
+  ]
+}
