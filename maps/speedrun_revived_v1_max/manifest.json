@@ -1,6 +1,6 @@
 {
   "map": "speedrun_revived_v1_max",
-  "updatedAt": "2026-06-19T05:41:35.428482Z",
+  "updatedAt": "2026-12-08T18:00:00.511Z",
   "runs": [
     {
       "uid": "PZEEST28U",
@@ -28,6 +28,35 @@
           "name": "46324.replay.xz",
           "off": 454829,
           "size": 41964
+        }
+      ]
+    },
+    {
+      "uid": "EDSTRN92P",
+      "rid": 99559,
+      "hash": "44b44bb86480a3940254842bd9e863eb2f1940d77bd1d0c22903f91eae7d51bd",
+      "t": 25643,
+      "sid": "STEAM_0:1:535992651",
+      "at": "2026-12-08T16:25:54.000Z",
+      "zip": "00025643_STEAM_0_1_535992651_20261208-162554.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_revived_v1_max-20261208-#EDSTRN92P.dem",
+          "off": 77,
+          "size": 213681
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_revived_v1_max-20261208-#EDSTRN92P.analysis.json",
+          "off": 213845,
+          "size": 268104
+        },
+        {
+          "type": "replay",
+          "name": "99559.replay.xz",
+          "off": 481994,
+          "size": 45980
         }
       ]
     }

@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-08T00:00:00.486Z",
+  "updatedAt": "2026-12-08T18:00:00.511Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -2176,9 +2176,9 @@
       "manifest": "maps/speedrun_alone/manifest.json"
     },
     "speedrun_revived_v1_max": {
-      "n": 1,
+      "n": 2,
       "best": 21501,
-      "at": "2026-04-28T14:46:12Z",
+      "at": "2026-12-08T16:25:54.000Z",
       "manifest": "maps/speedrun_revived_v1_max/manifest.json"
     },
     "speedrun_retro_edition": {
