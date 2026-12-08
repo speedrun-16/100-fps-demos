@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_creepy",
+  "updatedAt": "2026-12-08T00:00:00.486Z",
+  "runs": [
+    {
+      "uid": "LDN8H5BOY",
+      "rid": 99468,
+      "hash": "7d5b684464f017d2f722c4b4f46e4584ab2109246abd8af2ecc260ca2c6843e8",
+      "t": 11989,
+      "sid": "STEAM_0:1:535992651",
+      "at": "2026-12-07T18:08:21.000Z",
+      "zip": "00011989_STEAM_0_1_535992651_20261207-180821.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_creepy-20261207-#LDN8H5BOY.dem",
+          "off": 69,
+          "size": 119061
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_creepy-20261207-#LDN8H5BOY.analysis.json",
+          "off": 119209,
+          "size": 133708
+        },
+        {
+          "type": "replay",
+          "name": "99468.replay.xz",
+          "off": 252962,
+          "size": 21740
+        }
+      ]
+    }
+  ]
+}

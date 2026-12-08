@@ -6,9 +6,9 @@ Map-level archive directory for the 100 FPS category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 364 |
-| Archived PBs | 1210 |
-| Latest Update | 2026-12-06 |
+| Maps | 365 |
+| Archived PBs | 1211 |
+| Latest Update | 2026-12-07 |
 
 ## Structure
 

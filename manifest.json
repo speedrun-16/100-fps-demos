@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-07T00:00:04.406Z",
+  "updatedAt": "2026-12-08T00:00:00.486Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -764,6 +764,12 @@
       "best": 18309,
       "at": "2026-08-04T11:18:55.000Z",
       "manifest": "maps/speedrun_desert_fix/manifest.json"
+    },
+    "speedrun_creepy": {
+      "n": 1,
+      "best": 11989,
+      "at": "2026-12-07T18:08:21.000Z",
+      "manifest": "maps/speedrun_creepy/manifest.json"
     },
     "speedrun_df_r7_brigi": {
       "n": 5,
