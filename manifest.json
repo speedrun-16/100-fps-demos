@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-10T00:00:00.538Z",
+  "updatedAt": "2026-12-10T18:00:00.448Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -1540,9 +1540,9 @@
       "manifest": "maps/speedrun_morzna/manifest.json"
     },
     "speedrun_hearts": {
-      "n": 3,
+      "n": 4,
       "best": 12817,
-      "at": "2026-08-08T09:52:04.000Z",
+      "at": "2026-12-10T16:39:20.000Z",
       "manifest": "maps/speedrun_hearts/manifest.json"
     },
     "speedrun_perspective_beta1": {

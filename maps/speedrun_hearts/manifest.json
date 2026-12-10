@@ -1,6 +1,6 @@
 {
   "map": "speedrun_hearts",
-  "updatedAt": "2026-08-08T12:00:00.863Z",
+  "updatedAt": "2026-12-10T18:00:00.448Z",
   "runs": [
     {
       "uid": "BR3TVK5U2",
@@ -28,6 +28,35 @@
           "name": "54204.replay.xz",
           "off": 292396,
           "size": 25260
+        }
+      ]
+    },
+    {
+      "uid": "DDK5V5UPG",
+      "rid": 99730,
+      "hash": "d21ec82adbabb4311abef2e04c89417d56d5747e18860f503ef0f8d530f63fba",
+      "t": 13508,
+      "sid": "STEAM_0:1:780576434",
+      "at": "2026-12-10T16:39:20.000Z",
+      "zip": "00013508_STEAM_0_1_780576434_20261210-163920.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_hearts-20261210-#DDK5V5UPG.dem",
+          "off": 69,
+          "size": 126261
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_hearts-20261210-#DDK5V5UPG.analysis.json",
+          "off": 126409,
+          "size": 161577
+        },
+        {
+          "type": "replay",
+          "name": "99730.replay.xz",
+          "off": 288031,
+          "size": 25448
         }
       ]
     },
