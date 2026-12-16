@@ -8,7 +8,7 @@ Personal best demo archive for the 100 FPS category.
 | :-- | --: |
 | Maps | 366 |
 | Archived PBs | 1216 |
-| Latest Update | 2026-12-11 |
+| Latest Update | 2026-12-16 |
 
 ## Structure
 

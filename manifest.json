@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-12T00:00:00.459Z",
+  "updatedAt": "2026-12-16T06:00:00.698Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -821,8 +821,8 @@
     },
     "speedrun_illumination": {
       "n": 3,
-      "best": 25935,
-      "at": "2026-01-05T15:56:28Z",
+      "best": 25862,
+      "at": "2026-12-16T03:32:58.000Z",
       "manifest": "maps/speedrun_illumination/manifest.json"
     },
     "speedrun_enemy_m0d": {
