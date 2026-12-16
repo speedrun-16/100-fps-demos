@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-16T06:00:00.698Z",
+  "updatedAt": "2026-12-16T12:00:00.587Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -1169,8 +1169,8 @@
     },
     "speedrun_outside_estonia2": {
       "n": 6,
-      "best": 18626,
-      "at": "2026-07-18T09:55:05.000Z",
+      "best": 18623,
+      "at": "2026-12-16T09:51:55.000Z",
       "manifest": "maps/speedrun_outside_estonia2/manifest.json"
     },
     "speedrun_onstyle": {
