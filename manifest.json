@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-16T12:00:00.587Z",
+  "updatedAt": "2026-12-17T18:00:00.659Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -1408,9 +1408,9 @@
       "manifest": "maps/speedrun_wander/manifest.json"
     },
     "speedrun_emevaelx3": {
-      "n": 1,
-      "best": 94713,
-      "at": "2026-11-21T21:29:38.000Z",
+      "n": 2,
+      "best": 67824,
+      "at": "2026-12-17T15:33:28.000Z",
       "manifest": "maps/speedrun_emevaelx3/manifest.json"
     },
     "speedrun_simplecity": {
@@ -2004,7 +2004,7 @@
     "speedrun_chemical": {
       "n": 13,
       "best": 9805,
-      "at": "2026-10-24T17:58:37.000Z",
+      "at": "2026-12-17T14:43:58.000Z",
       "manifest": "maps/speedrun_chemical/manifest.json"
     },
     "speedrun_bieber": {
