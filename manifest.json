@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-17T18:00:00.659Z",
+  "updatedAt": "2026-12-18T12:00:00.661Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -436,9 +436,9 @@
       "manifest": "maps/speedrun_obzactz/manifest.json"
     },
     "speedrun_jeans_short": {
-      "n": 13,
+      "n": 14,
       "best": 10469,
-      "at": "2026-10-22T17:23:29.000Z",
+      "at": "2026-12-18T10:47:29.000Z",
       "manifest": "maps/speedrun_jeans_short/manifest.json"
     },
     "speedrun_hatemeworld_b1": {
@@ -1408,9 +1408,9 @@
       "manifest": "maps/speedrun_wander/manifest.json"
     },
     "speedrun_emevaelx3": {
-      "n": 2,
-      "best": 67824,
-      "at": "2026-12-17T15:33:28.000Z",
+      "n": 3,
+      "best": 63970,
+      "at": "2026-12-18T09:28:32.000Z",
       "manifest": "maps/speedrun_emevaelx3/manifest.json"
     },
     "speedrun_simplecity": {

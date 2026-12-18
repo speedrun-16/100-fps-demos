@@ -1,6 +1,6 @@
 {
   "map": "speedrun_jeans_short",
-  "updatedAt": "2026-10-22T18:00:05.101Z",
+  "updatedAt": "2026-12-18T12:00:00.661Z",
   "runs": [
     {
       "uid": "SJ0U3AEKX",
@@ -318,6 +318,35 @@
           "name": "694.replay.xz",
           "off": 280526,
           "size": 21956
+        }
+      ]
+    },
+    {
+      "uid": "VN6RXGCAM",
+      "rid": 100726,
+      "hash": "c924d931ac5135d29d3793f2ca8e1b8e1cd39816a641e2afacd65f9d693b253d",
+      "t": 10943,
+      "sid": "STEAM_0:1:49633955",
+      "at": "2026-12-18T10:47:29.000Z",
+      "zip": "00010943_STEAM_0_1_49633955_20261218-104729.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_jeans_short-20261218-#VN6RXGCAM.dem",
+          "off": 74,
+          "size": 126700
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_jeans_short-20261218-#VN6RXGCAM.analysis.json",
+          "off": 126858,
+          "size": 135100
+        },
+        {
+          "type": "replay",
+          "name": "100726.replay.xz",
+          "off": 262004,
+          "size": 20840
         }
       ]
     },

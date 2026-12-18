@@ -1,7 +1,36 @@
 {
   "map": "speedrun_emevaelx3",
-  "updatedAt": "2026-12-17T18:00:00.659Z",
+  "updatedAt": "2026-12-18T12:00:00.660Z",
   "runs": [
+    {
+      "uid": "WKJTS9ANP",
+      "rid": 100666,
+      "hash": "00100fe4cd503ebfde3bb44e83de02c2f4f83ed3e51a9f4b21315a36a2909723",
+      "t": 63970,
+      "sid": "STEAM_0:1:771348382",
+      "at": "2026-12-18T09:28:32.000Z",
+      "zip": "00063970_STEAM_0_1_771348382_20261218-092832.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_emevaelx3-20261218-#WKJTS9ANP.dem",
+          "off": 72,
+          "size": 524634
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_emevaelx3-20261218-#WKJTS9ANP.analysis.json",
+          "off": 524788,
+          "size": 574701
+        },
+        {
+          "type": "replay",
+          "name": "100666.replay.xz",
+          "off": 1099535,
+          "size": 110640
+        }
+      ]
+    },
     {
       "uid": "SDKHEORX5",
       "rid": 100563,
