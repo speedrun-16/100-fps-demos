@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-18T12:00:00.661Z",
+  "updatedAt": "2026-12-19T12:00:01.078Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -413,8 +413,8 @@
     },
     "speedrun_confusion3": {
       "n": 6,
-      "best": 15089,
-      "at": "2026-08-08T09:23:01.000Z",
+      "best": 15078,
+      "at": "2026-12-19T11:57:10.000Z",
       "manifest": "maps/speedrun_confusion3/manifest.json"
     },
     "speedrun_mountains2020": {
@@ -1858,9 +1858,9 @@
       "manifest": "maps/speedrun_alcium/manifest.json"
     },
     "deathrun_fusion_ancient": {
-      "n": 5,
+      "n": 6,
       "best": 12532,
-      "at": "2026-08-10T11:42:49.000Z",
+      "at": "2026-12-19T09:04:42.000Z",
       "manifest": "maps/deathrun_fusion_ancient/manifest.json"
     },
     "speedrun_euphoria2": {
