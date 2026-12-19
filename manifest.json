@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-19T12:00:01.078Z",
+  "updatedAt": "2026-12-19T18:00:00.561Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -413,8 +413,8 @@
     },
     "speedrun_confusion3": {
       "n": 6,
-      "best": 15078,
-      "at": "2026-12-19T11:57:10.000Z",
+      "best": 14990,
+      "at": "2026-12-19T12:25:10.000Z",
       "manifest": "maps/speedrun_confusion3/manifest.json"
     },
     "speedrun_mountains2020": {
