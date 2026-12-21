@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-19T18:00:00.561Z",
+  "updatedAt": "2026-12-21T00:00:00.577Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -1060,9 +1060,9 @@
       "manifest": "maps/speedrun_fr33d0m_fix/manifest.json"
     },
     "bhop_avantura": {
-      "n": 1,
-      "best": 23929,
-      "at": "2026-12-09T20:48:32.000Z",
+      "n": 2,
+      "best": 21952,
+      "at": "2026-12-20T19:10:54.000Z",
       "manifest": "maps/bhop_avantura/manifest.json"
     },
     "speedrun_sunnies": {
