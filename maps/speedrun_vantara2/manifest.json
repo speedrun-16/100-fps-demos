@@ -1,0 +1,35 @@
+{
+  "map": "speedrun_vantara2",
+  "updatedAt": "2026-12-22T18:00:04.912Z",
+  "runs": [
+    {
+      "uid": "NNK93MHE7",
+      "rid": 101514,
+      "hash": "7c855939f64566f3adbea16237c4ae8a9f6dce030c19694d62f8c518bc9e206b",
+      "t": 51294,
+      "sid": "STEAM_0:1:780576434",
+      "at": "2026-12-22T16:39:04.000Z",
+      "zip": "00051294_STEAM_0_1_780576434_20261222-163904.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "speedrun_vantara2-20261222-#NNK93MHE7.dem",
+          "off": 71,
+          "size": 372148
+        },
+        {
+          "type": "analysis",
+          "name": "speedrun_vantara2-20261222-#NNK93MHE7.analysis.json",
+          "off": 372300,
+          "size": 521777
+        },
+        {
+          "type": "replay",
+          "name": "101514.replay.xz",
+          "off": 894123,
+          "size": 89928
+        }
+      ]
+    }
+  ]
+}

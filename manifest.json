@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-21T00:00:00.577Z",
+  "updatedAt": "2026-12-22T18:00:04.912Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -578,6 +578,12 @@
       "best": 21324,
       "at": "2026-02-05T11:55:55Z",
       "manifest": "maps/deathrun_temple/manifest.json"
+    },
+    "speedrun_vantara2": {
+      "n": 1,
+      "best": 51294,
+      "at": "2026-12-22T16:39:04.000Z",
+      "manifest": "maps/speedrun_vantara2/manifest.json"
     },
     "speedrun_hl_beta": {
       "n": 1,
