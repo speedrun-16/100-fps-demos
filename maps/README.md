@@ -8,7 +8,7 @@ Map-level archive directory for the 100 FPS category.
 | :-- | --: |
 | Maps | 370 |
 | Archived PBs | 1227 |
-| Latest Update | 2026-12-26 |
+| Latest Update | 2026-12-27 |
 
 ## Structure
 

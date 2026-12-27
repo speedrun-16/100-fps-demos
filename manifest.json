@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-27T00:00:00.815Z",
+  "updatedAt": "2026-12-27T18:00:00.115Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -1409,8 +1409,8 @@
     },
     "speedrun_solivore": {
       "n": 1,
-      "best": 39539,
-      "at": "2026-12-26T19:01:51.000Z",
+      "best": 38948,
+      "at": "2026-12-27T17:06:08.000Z",
       "manifest": "maps/speedrun_solivore/manifest.json"
     },
     "speedrun_wampirex": {
