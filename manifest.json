@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-28T18:00:00.326Z",
+  "updatedAt": "2026-12-29T06:00:00.119Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -1850,6 +1850,12 @@
       "best": 13027,
       "at": "2026-07-24T16:34:28.000Z",
       "manifest": "maps/speedrun_hiddenlab/manifest.json"
+    },
+    "speedrun_gladiel_beta1": {
+      "n": 1,
+      "best": 34393,
+      "at": "2026-12-29T00:30:53.000Z",
+      "manifest": "maps/speedrun_gladiel_beta1/manifest.json"
     },
     "speedrun_noideaforname": {
       "n": 1,
