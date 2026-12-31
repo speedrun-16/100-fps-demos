@@ -1,7 +1,7 @@
 {
   "category": 1,
   "categoryName": "100 FPS",
-  "updatedAt": "2026-12-30T18:00:00.241Z",
+  "updatedAt": "2026-12-31T00:00:00.163Z",
   "maps": {
     "speedrun_opcode_large_test": {
       "n": 1,
@@ -2112,7 +2112,7 @@
     "speedrun_euphoria": {
       "n": 12,
       "best": 23490,
-      "at": "2026-12-30T17:58:34.000Z",
+      "at": "2026-12-30T18:20:08.000Z",
       "manifest": "maps/speedrun_euphoria/manifest.json"
     },
     "deathrun_aztec_hd": {
